@@ -1,1 +1,1 @@
-Welcome to the AZ-204 wiki!
+This is wiki-1 page.
